@@ -1,0 +1,1 @@
+import gsap from 'gsap';import {ScrollTrigger} from 'gsap/ScrollTrigger';gsap.registerPlugin(ScrollTrigger);export {gsap,ScrollTrigger};export const reduced=()=>window.matchMedia('(prefers-reduced-motion: reduce)').matches;export const desktop=()=>window.matchMedia('(hover: hover) and (min-width: 900px)').matches;
